@@ -1,0 +1,19 @@
+{
+  "candidateId": "8c2146d4-9fe4-4c74-af23-b96951f3e659",
+  "projectId": "1e97062a-8e62-4019-adea-f659baf3f589",
+  "runId": "2d46cc87-fe5c-49f9-b57a-f044d1e74a70",
+  "conversationId": "1a5efdf7-09d3-4f31-b90c-1c46f77d148e",
+  "provenance": {
+    "summary": "Detected from assets/imagegen-prompts.md after a successful run.",
+    "detectedAt": 1784748310774
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "assets/imagegen-prompts.md",
+      "label": "assets/imagegen-prompts.md",
+      "size": 9931,
+      "copied": true
+    }
+  ]
+}
